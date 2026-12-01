@@ -1,19 +1,16 @@
 {
-  "version": "0.11.1",
-  "description": "Magentical AI daemon — connects your Android phone to Kiro on your laptop",
+  "version": "0.12.0",
+  "description": "Magentical AI daemon — connects your Android phone to AI coding CLIs on your laptop",
   "homepage": "https://github.com/JoeDorseyJr/magentical",
   "license": "Proprietary",
   "url": [
-    "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v0.11.1/magentical-server.exe",
-    "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v0.11.1/install-server-windows.ps1"
+    "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v0.12.0/magentical-server.exe",
+    "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v0.12.0/install-server-windows.ps1"
   ],
   "hash": [
-    "sha256:00a5377d8ed5406d263e1b36546c61e51379b0a4372f202ae4eee5b29f8bf08b",
-    "sha256:c6403844d002be4f030e19a069ad23dd8b21647c114e2053b3a019b2489dd997"
+    "sha256:9032e6649f384973ea1c202b56c653f0c6d22e191c5b5d735397cac78969316a",
+    "sha256:38abc99f7697a6028ca8779b8c8ba368d342670b3471bf5158656655ecb36ce3"
   ],
-  "suggest": {
-    "nssm": "nssm"
-  },
   "installer": {
     "script": [
       "Write-Host ''",
@@ -21,13 +18,11 @@
       "Write-Host '║   Magentical Server installed                        ✓  ║' -ForegroundColor Cyan",
       "Write-Host '╚══════════════════════════════════════════════════════════╝' -ForegroundColor Cyan",
       "Write-Host ''",
-      "Write-Host 'NEXT STEP — Register as a Windows Service:' -ForegroundColor Yellow",
+      "Write-Host 'NEXT STEP — Register the login startup task (no admin needed):' -ForegroundColor Yellow",
       "Write-Host ''",
       "Write-Host \"  powershell -ExecutionPolicy Bypass -File `\"$dir\\install-server-windows.ps1`\"\" -ForegroundColor Green",
       "Write-Host ''",
       "Write-Host 'You will be prompted for:' -ForegroundColor White",
-      "Write-Host '  • Token ID      (from Joe)' -ForegroundColor Gray",
-      "Write-Host '  • Token Secret  (from Joe)' -ForegroundColor Gray",
       "Write-Host '  • PROJECTS_ROOT (your code folder, e.g. C:\\Users\\you\\Projects)' -ForegroundColor Gray",
       "Write-Host ''",
       "Write-Host 'After that, the Magentical icon appears in your notification area.' -ForegroundColor White",
@@ -35,5 +30,5 @@
       "Write-Host ''"
     ]
   },
-  "notes": "Run install-server-windows.ps1 to register as a Windows Service.\nYou will be prompted for your Cloudflare Access credentials."
+  "notes": "Run install-server-windows.ps1 to register a login startup task (no admin needed).\nThen scan the QR code at http://localhost:7765/pair with the Magentical app."
 }
