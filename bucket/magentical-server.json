@@ -1,14 +1,14 @@
 {
-  "version": "0.12.1",
+  "version": "0.12.2",
   "description": "Magentical AI daemon — connects your Android phone to AI coding CLIs on your laptop",
   "homepage": "https://github.com/JoeDorseyJr/magentical",
   "license": "Proprietary",
   "url": [
-    "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v0.12.1/magentical-server.exe",
-    "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v0.12.1/install-server-windows.ps1"
+    "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v0.12.2/magentical-server.exe",
+    "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v0.12.2/install-server-windows.ps1"
   ],
   "hash": [
-    "sha256:b27da39b1b43bd94a9371960ed2b71ba8460852a4ea03f5452e07e8e6cd83adf",
+    "sha256:b9b20c7bd09cdd41c80f13ca3f39d46e8b1f5488e1133fdded52a7f57845c66e",
     "sha256:38abc99f7697a6028ca8779b8c8ba368d342670b3471bf5158656655ecb36ce3"
   ],
   "installer": {
